@@ -1,25 +1,21 @@
-# Gamchan Kang · 강감찬
+# Hey, I'm Gamchan 👋
 
-I'm an **AI Engineer at GenON** interested in LLM agents, workflow automation, and audio signal processing.
+I'm an **AI engineer at GenON**. I build apps with LLMs and run the infrastructure behind them.
 
-I like to start by asking what would count as a correct result. For a retrieval agent, that means checking two things separately. Did it find the right evidence? Does the answer actually follow from that evidence?
+One day I'm figuring out how to fit a model into GPU memory. The next, I'm tracking down why a search result lost its table headers.
 
-## What I'm exploring
+## 🛠️ What I work on
 
-- **Retrieval-augmented generation** — How can an agent keep the context of a table intact when searching long documents?
-- **Text-to-SQL** — How can we tell whether a query answers the user's question, even when it runs without errors?
-- **Workflow automation** — How can a pipeline recover from a failed step without repeating work that already succeeded?
+- **AI platforms** · Serving models with vLLM, managing GPUs, and deploying on Kubernetes
+- **LLM apps** · Building document search, Text-to-SQL tools, and AI agents
+- **Evaluation** · Checking what the model retrieved, whether the answer holds up, and how long it took
 
-## Tools by area
+## 🎸 Off the clock
 
-| Area | Tools |
-| --- | --- |
-| Agents & APIs | Python, LangGraph, FastAPI |
-| Machine learning | PyTorch, Hugging Face, MLflow |
-| Web & data | JavaScript, React, Node.js, MySQL |
-| Audio & signal processing | C++, JUCE, librosa, SciPy |
+I play guitar and write music. I also like tinkering with audio signals in C++ and Python.
 
-## Background
+<details>
+<summary>🎓 A bit of background</summary>
 
 | Period | Experience |
 | --- | --- |
@@ -28,4 +24,6 @@ I like to start by asking what would count as a correct result. For a retrieval 
 | Jul 2023 – Jan 2024 | **AID** · Student club organizing team at Pusan National University |
 | Mar 2017 – Feb 2024 | **Pusan National University** · Electronics Engineering / Computer Science and Engineering |
 
-[More about me on Linktree](https://linktr.ee/kanggamchan)
+</details>
+
+[Find me elsewhere ↗](https://linktr.ee/kanggamchan)
