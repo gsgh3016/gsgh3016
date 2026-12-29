@@ -41,18 +41,21 @@ I like figuring out **where an agent needs to make a decision and where a simple
 ![OracleDB](https://img.shields.io/badge/OracleDB-C74634?style=flat)
 ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat&logo=redis&logoColor=white)
 
+## 💼 Career
+
+**GenON** · AI Engineer  
+Apr 2025 – Present
+
+## 🎓 Education
+
+**NAVER Boostcamp AI Tech** · 7th cohort, NLP track  
+Aug 2024 – Feb 2025
+
+**Pusan National University** · Electronics Engineering / Computer Science and Engineering  
+Mar 2017 – Feb 2024
+
+- **AID** · Student club organizing team (Jul 2023 – Jan 2024)
+
 ## 🎸 Off the clock
 
 I play guitar and write music. I also like tinkering with audio signals in C++ and Python.
-
-<details>
-<summary>🎓 A bit of background</summary>
-
-| Period | Experience |
-| --- | --- |
-| Apr 2025 – Present | **GenON** · AI Engineer |
-| Aug 2024 – Feb 2025 | **NAVER Boostcamp AI Tech** · 7th cohort, NLP track |
-| Jul 2023 – Jan 2024 | **AID** · Student club organizing team at Pusan National University |
-| Mar 2017 – Feb 2024 | **Pusan National University** · Electronics Engineering / Computer Science and Engineering |
-
-</details>
