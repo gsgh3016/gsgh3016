@@ -2,15 +2,15 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/gamchan-kang/) [![Velog](https://img.shields.io/badge/Velog-20C997?style=flat&logo=velog&logoColor=black)](https://velog.io/@gsgh3016) [![Proact0](https://img.shields.io/badge/Proact0-181717?style=flat&logo=github&logoColor=white)](https://github.com/Proact0/Act1-Entertainment)
 
-I'm an **AI engineer at GenON**. I build apps with LLMs and run the infrastructure behind them.
+I'm an **AI engineer at GenON**. I design agent workflows and run the infrastructure behind them.
 
-One day I'm figuring out how to fit a model into GPU memory. The next, I'm tracking down why a search result lost its table headers.
+I like figuring out **where an agent needs to make a decision and where a simple rule will do**.
 
 ## 🛠️ What I work on
 
-- **AI platforms** · Serving models with vLLM, managing GPUs, and deploying on Kubernetes
-- **LLM apps** · Building document search, Text-to-SQL tools, and AI agents
-- **Evaluation** · Checking what the model retrieved, whether the answer holds up, and how long it took
+- **Agent topology** · For document search, I let one agent plan the steps, use rules to route each one, and send the task back for a new plan if the answer fails validation.
+- **LLM apps & evaluation** · For Text-to-SQL, I replaced an open-ended loop with a fixed sequence and checked both the SQL logic and the query results.
+- **AI platforms** · I serve models with vLLM on Kubernetes and tune GPU allocation around context length and concurrent requests.
 
 ## 💻 Tech stack
 
