@@ -6,6 +6,21 @@ I'm an **AI engineer at GenON**. I design agent workflows and run the infrastruc
 
 I like figuring out **where an agent needs to make a decision and where a simple rule will do**.
 
+## 💼 Career
+
+**GenON** · AI Engineer  
+Apr 2025 – Present
+
+## 🎓 Education
+
+**NAVER Boostcamp AI Tech** · 7th cohort, NLP track  
+Aug 2024 – Feb 2025
+
+**Pusan National University** · Electronics Engineering / Computer Science and Engineering  
+Mar 2017 – Feb 2024
+
+- **AID** · Student club organizing team (Jul 2023 – Jan 2024)
+
 ## 🛠️ What I work on
 
 - **Agent topology** · For document search, I let one agent plan the steps, use rules to route each one, and send the task back for a new plan if the answer fails validation.
@@ -40,21 +55,6 @@ I like figuring out **where an agent needs to make a decision and where a simple
 ![Weaviate](https://img.shields.io/badge/Weaviate-253746?style=flat)
 ![OracleDB](https://img.shields.io/badge/OracleDB-C74634?style=flat)
 ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat&logo=redis&logoColor=white)
-
-## 💼 Career
-
-**GenON** · AI Engineer  
-Apr 2025 – Present
-
-## 🎓 Education
-
-**NAVER Boostcamp AI Tech** · 7th cohort, NLP track  
-Aug 2024 – Feb 2025
-
-**Pusan National University** · Electronics Engineering / Computer Science and Engineering  
-Mar 2017 – Feb 2024
-
-- **AID** · Student club organizing team (Jul 2023 – Jan 2024)
 
 ## 🎸 Off the clock
 
