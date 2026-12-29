@@ -14,35 +14,32 @@ One day I'm figuring out how to fit a model into GPU memory. The next, I'm track
 
 ## 💻 Tech stack
 
-**Platform & serving**
+**Infrastructure & model serving**
 
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-6172FF?style=flat&logo=docker&logoColor=white)
 ![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=flat&logo=vllm&logoColor=black)
-![GPU/MIG](https://img.shields.io/badge/GPU%2FMIG-76B900?style=flat&logo=nvidia&logoColor=black)
-![NFS](https://img.shields.io/badge/NFS-526575?style=flat)
 
-**LLM applications**
+**AI frameworks & tools**
 
 ![LangGraph](https://img.shields.io/badge/LangGraph-7FC8FF?style=flat&logo=langgraph&logoColor=black)
 ![Flowise](https://img.shields.io/badge/Flowise-2684FF?style=flat)
-![RAG](https://img.shields.io/badge/RAG-586475?style=flat)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat&logo=modelcontextprotocol&logoColor=white)
-![Text-to-SQL](https://img.shields.io/badge/Text--to--SQL-475569?style=flat)
-
-**Evaluation & tracing**
-
+![PaddleOCR](https://img.shields.io/badge/PaddleOCR-0052CC?style=flat)
 ![Langfuse](https://img.shields.io/badge/Langfuse-0F172A?style=flat)
-![G-Eval](https://img.shields.io/badge/G--Eval-636674?style=flat)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=flat)
 
-**Backend & data pipelines**
+**Backend & messaging**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat&logo=celery&logoColor=white)
-![APScheduler](https://img.shields.io/badge/APScheduler-495867?style=flat)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
+
+**Databases & caching**
+
+![Weaviate](https://img.shields.io/badge/Weaviate-253746?style=flat)
 ![OracleDB](https://img.shields.io/badge/OracleDB-C74634?style=flat)
-![OCR](https://img.shields.io/badge/OCR-546570?style=flat)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat&logo=redis&logoColor=white)
 
 ## 🎸 Off the clock
 
