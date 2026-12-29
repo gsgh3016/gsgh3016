@@ -1,6 +1,6 @@
 # Hey, I'm Gamchan 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/gamchan-kang/) [![Velog](https://img.shields.io/badge/Velog-20C997?style=flat&logo=velog&logoColor=black)](https://velog.io/@gsgh3016) [![Proact0](https://img.shields.io/badge/Proact0-181717?style=flat&logo=github&logoColor=white)](https://github.com/Proact0/Act1-Entertainment)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/gamchan-kang/) [![Velog](https://img.shields.io/badge/Velog-20C997?style=flat&logo=velog&logoColor=black)](https://velog.io/@gsgh3016)
 
 I'm an **AI engineer at GenON**. I design agent workflows and run the infrastructure behind them.
 
