@@ -1,52 +1,31 @@
-# 🤵 Hi! Welcome to Kang Gamchan's Github
+# Gamchan Kang · 강감찬
 
-## 🗣️ About Me
-- Interested in **AI Agent**, **Automation Pipeline**
-- Preper to **redefine** the problem, not just solving.
-- Enjoy to learning **deeper and newer**.
+I'm an **AI Engineer at GenON** interested in LLM agents, workflow automation, and audio signal processing.
 
-## 🧑‍💻 Career
+I like to start by asking what would count as a correct result. For a retrieval agent, that means checking two things separately. Did it find the right evidence? Does the answer actually follow from that evidence?
 
-```
-2025.04 ~ now:     GenON AI Engineer
-2024.08 ~ 2025.02: 네이버 부스트캠프 AI Tech 7기 NLP 트랙 
-2023.07 ~ 2024.01: 부산대학교 과동아리 AID 운영진 
-2017.03 ~ 2024.02: 부산대학교 전자공학과/정보컴퓨터공학과
-```
+## What I'm exploring
 
-### 🔗 Personal link 
-<a href="https://linktr.ee/kanggamchan" target="_blank"><img src="https://img.shields.io/badge/Linktree-43E55E"/></a>
-<hr>
+- **Retrieval-augmented generation** — How can an agent keep the context of a table intact when searching long documents?
+- **Text-to-SQL** — How can we tell whether a query answers the user's question, even when it runs without errors?
+- **Workflow automation** — How can a pipeline recover from a failed step without repeating work that already succeeded?
 
-## 🧑‍💻 Fields
+## Tools by area
 
-### 🤖 AI
-![Python](https://img.shields.io/badge/python-3776AB)
-![MLflow](https://img.shields.io/badge/MLflow-%231080DB)
-![FastAPI](https://img.shields.io/badge/FastAPI-%23419285)
-![LangGraph](https://img.shields.io/badge/LangGraph-%231C3C3C)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00)
-![SciPy](https://img.shields.io/badge/SciPy-%230C55A5)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-%23FFD21E)
+| Area | Tools |
+| --- | --- |
+| Agents & APIs | Python, LangGraph, FastAPI |
+| Machine learning | PyTorch, Hugging Face, MLflow |
+| Web & data | JavaScript, React, Node.js, MySQL |
+| Audio & signal processing | C++, JUCE, librosa, SciPy |
 
-### 🌏 Web
-![React.js](https://img.shields.io/badge/React-%2361DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-E34F26)
-![CSS3](https://img.shields.io/badge/css3-1572B6)
-![Java](https://img.shields.io/badge/Java-007396)
-![Node.js](https://img.shields.io/badge/node.js-%236DA55F)
-![Spring](https://img.shields.io/badge/Spring-%236DB33F)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1)
+## Background
 
-### 📈 Signal Analysis/Processing
-![C++](https://img.shields.io/badge/C++-00599C)
-![Librosa](https://img.shields.io/badge/Librosa-%23632CA6)
-![Juce](https://img.shields.io/badge/Juce-%238DC63F)
-![C](https://img.shields.io/badge/C-A8B9CC)
+| Period | Experience |
+| --- | --- |
+| Apr 2025 – Present | **GenON** · AI Engineer |
+| Aug 2024 – Feb 2025 | **NAVER Boostcamp AI Tech** · 7th cohort, NLP track |
+| Jul 2023 – Jan 2024 | **AID** · Student club organizing team at Pusan National University |
+| Mar 2017 – Feb 2024 | **Pusan National University** · Electronics Engineering / Computer Science and Engineering |
 
-<hr>
-
-## 📊 Activity in Github
-![Gamchan's GitHub stats](https://github-readme-stats.vercel.app/api?username=gsgh3016&show_icons=true&theme=radical)
+[More about me on Linktree](https://linktr.ee/kanggamchan)
